@@ -1,1 +1,56 @@
-{}
+{
+    platform: "github",
+
+    onboarding: false,
+    dependencyDashboard: false,
+    requireConfig: "optional",
+
+    prHourlyLimit: 10,
+    rangeStrategy: "bump",
+    recreateWhen: "always",
+    rebaseWhen: "behind-base-branch",
+
+    gitAuthor: "Renovate Bot <renovate-bot@test.com>",
+
+    extends: [],
+    ignorePresets: [
+        "group:monorepos",
+        "group:allNonMajor",
+        "group:all",
+        "group:recommended"
+    ],
+
+    baseBranchPatterns: ["main"],
+
+    repositories: [
+        // JAVA
+        "losador/38979",
+    ],
+
+    packageRules: [
+        {
+            prTitle: "[RENOVATE] Upgrade all dependencies",
+            labels: ["renovate"],
+            groupName: "All dependencies",
+            groupSlug: "all-dependencies",
+            matchPackagePatterns: [".*"],
+            separateMajorMinor: false,
+            separateMultipleMajor: false
+        },
+        {
+            matchManagers: ["maven-wrapper"],
+            enabled: false
+        },
+        {
+            matchManagers: ["terraform"],
+            matchPaths: [
+                "**/terraform/**",
+                "**/*.tf",
+                "**/*.tfvars",
+            ],
+            enabled: false
+        },
+    ],
+
+    fetchChangeLogs: "off",
+}
