@@ -1,4 +1,4 @@
-# minimal-reproduction-template
+# 38979
 
 First, read the [Renovate minimal reproduction instructions](https://github.com/renovatebot/renovate/blob/main/docs/development/minimal-reproductions.md).
 
@@ -6,12 +6,12 @@ Then replace the current `h1` with the Renovate Issue/Discussion number.
 
 ## Current behavior
 
-Explain the current behavior here.
+Renovate fails on updating mysql:mysql-connector-java with Unknown value error
 
 ## Expected behavior
 
-Explain the expected behavior here.
+Renovate sucesfully updates mysql:mysql-connector-java
 
 ## Link to the Renovate issue or Discussion
 
-Put your link to the Renovate issue or Discussion here.
+https://github.com/renovatebot/renovate/discussions/38979
